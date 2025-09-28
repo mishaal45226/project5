@@ -1,0 +1,148 @@
+*{
+    margin:0;
+    padding:0;
+    font-family:'Times New Roman', Times, serif;
+}
+.blueline {
+    height: 15px;
+    background-color: #001f5b;
+    width: 100%;
+  }
+  #mainheader{
+    display:flex;
+    justify-content: space-between;
+  }
+  .navbarleft{
+    display: flex;
+    height:90px;
+    padding:10px;
+    margin:30px 0px 0px 90px;
+  }
+.navbarright{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-right:100px;
+    margin-top:30px;
+    font-size: 15px;
+    color: rgba(2, 3, 129, 1);
+    font-weight: bold;
+    
+}
+.dropdown menu{
+  color: blue;
+}
+.navbarright  li{
+    list-style-type:none;
+    color:#263d7e;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.navbarright li:hover{
+  color: yellow;
+
+}
+.navbarright .infomenu select{
+  color: blue;
+ background-color: #ffbf3f;
+ width: 150px;
+padding:15px;
+border: none;
+
+}
+.navbarright .infomenu select:hover{
+  color: black;
+}
+.navbarright .dropdown-menu select p{
+  border: none;
+padding-right: 0px;
+font-size: 15px;
+}
+.bar {
+  display: flex; 
+  color:#263d7e;
+  justify-content: flex-end;
+  list-style: none; 
+  padding:0px; 
+  gap: 20px;
+  margin-right: 90px;
+
+
+}
+.bar li{
+font-size:20px;
+transition: 0.3s;
+cursor:pointer;
+position: relative;
+  top: -30px;
+
+}
+.bar li a:hover{
+  color:#ffbf3f
+
+}
+.bar li a{
+  text-decoration: none;
+}
+.search-bar {
+  display: flex;
+  align-items: center;
+}
+
+.search-bar input {
+  padding: 8px;
+  border: none;
+  border-right:none;
+  background-color: #ffbf3f;
+  color: white;
+  outline: none;
+  width:70px;
+  padding:15px;
+}
+
+.search-bar button {
+  background: none;
+  border: none;
+  border-left: none;
+  background-color: #ffbf3f;
+  cursor: pointer;
+  padding: 8px;
+  width: 70px;
+padding:15px;
+}
+.search-bar button i{
+  color: white;
+}
+.background img{
+    height:752.05px;
+    width:1600px;
+}
+.apply a{
+  display: block;
+  font-weight: 400;
+  text-align: center;
+  background-color:#ffbf3f;
+  padding:20px;
+  transition: 0.3s;
+  color: black;
+
+}
+.apply a:hover{
+  text-decoration: none;
+}
+
+#heading{
+  display:flex;
+  justify-content:space-between;
+}
+.body{
+  padding:170px 0px 0px 90px;
+}
+#heading img{
+  width:615px; 
+  height:410px;
+    display:flex;
+    justify-content: space-between;
+  }
+  
+ 

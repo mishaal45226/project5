@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home-FCCU University</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      .blueline {
+        background-color: #003366;
+        height: 10px;
+      }
+
+      #mainheader {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+      }
+
+      .navbarleft img {
+        height: 50px;
+      }
+
+      .navbarright {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+        align-items: center;
+      }
+
+      .navbarright li {
+        position: relative;
+      }
+
+      .navbarright li:hover .dropdown-content,
+      .navbarright li:hover .info-content {
+        display: block;
+      }
+
+      .dropdown-content,
+      .info-content {
+        display: none;
+        position: absolute;
+        background-color: white;
+        box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+        min-width: 160px;
+        z-index: 1;
+      }
+
+      .dropdown-content a,
+      .info-content a {
+        color: black;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+      }
+
+      .dropdown-content a:hover,
+      .info-content a:hover {
+        background-color: #f1f1f1;
+      }
+
+      .search-box {
+        display: flex;
+        align-items: center;
+      }
+
+      .search-box input[type="text"] {
+        padding: 5px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+      }
+
+      .fa-search {
+        margin-left: 5px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="blueline"></div>
+    <header id="mainheader">
+      <div class="navbarleft">
+        <img
+          src="https://www.fccollege.edu.pk/wp-content/uploads/2020/01/blue-logo-scl2.png"
+        />
+      </div>
+      <ul class="navbarright">
+        <li>Affiliation</li>
+        <li>
+          <div class="menu">
+            Website Directory
+            <div class="dropdown-content">
+              <a href="#">Intermediate</a>
+              <a href="#">Library</a>
+              <a href="#">CPPG</a>
+              <a href="#">CLT</a>
+            </div>
+          </div>
+        </li>
+        <li>Directory</li>
+        <li>Giving</li>
+        <li>
+          <div class="menu">
+            INFO FOR
+            <div class="info-content">
+              <a href="#">Students</a>
+              <a href="#">Alumni</a>
+              <a href="#">Faculty and Staff</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="search-box">
+            <input type="text" placeholder="Search.." />
+            <i class="fa fa-search"></i>
+          </div>
+        </li>
+      </ul>
+    </header>
+  </body>
+</html>
